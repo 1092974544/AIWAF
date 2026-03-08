@@ -52,6 +52,13 @@ logs/
 dist/
 build/
 
+# GeoIP databases (large binary files)
+proxy/geo/*.mmdb
+proxy/geo/*.xdb
+
+# Proxy logs
+proxy/logs/
+
 # Database backups
 backup_ai_waf_*.sql
 backups/
